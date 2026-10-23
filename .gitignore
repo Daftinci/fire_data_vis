@@ -1,2 +1,11 @@
+# raw data extracted from the zip, and the cached Natural Earth boundaries
 data/*.json
+data/naturalearth/
+
+# rendered results are easy to regenerate and large
+outputs/videos/
+outputs/checks/
+
 .ipynb_checkpoints/
+__pycache__/
+*.pyc

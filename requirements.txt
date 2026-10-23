@@ -1,0 +1,8 @@
+# Versions this project was developed with (Python 3.12)
+numpy>=2.5
+pandas>=3.0
+matplotlib>=3.11
+seaborn>=0.13
+geopandas>=1.2      # needs shapely and pyogrio, installed with it
+imageio-ffmpeg>=0.6 # bundled ffmpeg, used to write the MP4 files
+ipykernel>=7.4      # to run the notebook
